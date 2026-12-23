@@ -1,3 +1,5 @@
+> **Superseded by [ThoxDive](https://github.com/Thox-ai/ThoxDive) on 2026-12-22.** This fork is merged there through `2f13fb4`, with the other THOX forks of DeskDive, and the command is now `thoxdive`. New work lands in ThoxDive. This repository is kept for its history.
+
 <div align="center">
 
 <picture>
